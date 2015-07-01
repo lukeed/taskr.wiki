@@ -1,6 +1,20 @@
++ [Summary](#summary)
++ [Rationale](#rationale)
++ [CLI Engine](#cli-engine)
++ [Core](#core)
++ [Utilities](#utilities)
++ [Formatter](#formatter)
++ [Emitter](#emitter)
 + [Plugins](#plugins)
 
-# Plugins
+## Summary
+## Rationale
+## CLI Engine
+## Core
+## Utilities
+## Formatter
+## Emitter
+## Plugins
 
 + [babel](https://github.com/bucaran/fly-babel)
 + [coffee](https://github.com/bucaran/fly-coffee)
