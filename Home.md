@@ -6,22 +6,29 @@
 
 + [Summary](#summary)
 + [Rationale](#rationale)
-+ [CLI Engine](#cli-engine)
-+ [Core](#core)
-+ [Utilities](#utilities)
-+ [Formatter](#formatter)
-+ [Emitter](#emitter)
++ [Modules](#modules)
+  + [CLI Engine](#cli-engine)
+  + [Core](#core)
+  + [Emitter](#emitter)
+  + [Utilities](#utilities)
+  + [Formatter](#formatter)
+
 + [Plugins](#plugins)
+
++ [Dependencies](#dependencies)
 
 ## Summary
 ## Rationale
-## CLI Engine
-## Core
-## Utilities
-## Formatter
-## Emitter
-## Plugins
 
+## Modules
+### CLI Engine
+### Core
+### Utilities
+### Formatter
+### Emitter
+
+## Dependencies
+## Plugins
 + [babel](https://github.com/bucaran/fly-babel)
 + [coffee](https://github.com/bucaran/fly-coffee)
 + [mocha](https://github.com/bucaran/fly-mocha)
