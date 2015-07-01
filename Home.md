@@ -5,6 +5,7 @@
 </div>
 
 ##### Table of Contents
+
 + [Summary](#summary)
 + [Rationale](#rationale)
 + [Modules](#modules)
@@ -13,9 +14,7 @@
   + [Emitter](#emitter)
   + [Utilities](#utilities)
   + [Formatter](#formatter)
-
 + [Plugins](#plugins)
-
 + [Dependencies](#dependencies)
 
 ## Summary
