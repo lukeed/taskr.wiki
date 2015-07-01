@@ -1,8 +1,8 @@
-<p align="center">
+<div align="left">
   <a href="http://github.com/flyjs/fly">
-    <img width=120px  src="https://cloud.githubusercontent.com/assets/8317250/8430194/35c6043a-1f6a-11e5-8cbd-af6cc86baa84.png">
+    <img width=90px  src="https://cloud.githubusercontent.com/assets/8317250/8430194/35c6043a-1f6a-11e5-8cbd-af6cc86baa84.png">
   </a>
-</p>
+</div>
 
 + [Summary](#summary)
 + [Rationale](#rationale)
