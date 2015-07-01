@@ -1,1 +1,7 @@
-Welcome to the fly wiki!
+# Plugins
+
++ fly-babelify
++ fly-coffee
++ fly-mocha
++ fly-eslint
++ fly-uglify
