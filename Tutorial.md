@@ -96,7 +96,7 @@ You can yield any value from a generator function. If you `yield` a Promise, _Fl
 
 ### Screencast
 
-[![asciicast](https://asciinema.org/a/6xfw5dihbe9zlj23y8da9w1tf.png)](https://asciinema.org/a/6xfw5dihbe9zlj23y8da9w1tf)
+[![asciicast](https://asciinema.org/a/23283.png)](https://asciinema.org/a/23283)
 
 
 
