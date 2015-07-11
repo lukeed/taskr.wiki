@@ -1,7 +1,6 @@
 ## _Fly_ Quickstart
-> < 5 min read
 
-This tutorial will guide you through installing _Fly_ and running a simple task.
+This tutorial will guide you through installing _Fly_ and running a simple task. 
 
 1. First let's create a sample directory:
 
@@ -33,7 +32,7 @@ $EDITOR Flyfile.babel.js
 > Flyfiles can be written in ES5/[6](/examples/Flyfile.babel.js)/[7](/examples/Flyfile7.babel.js) and [other](https://github.com/jashkenas/coffeescript/wiki/List-of-languages-that-compile-to-JS) variants.
 
 ES5
-```
+```js
 exports.default = function* () {
   yield this
     .source("secret")
@@ -48,6 +47,12 @@ export default function* () {
     .target("backup")
 }
 ```
+
+### Explanation
+
+Every task inside your Flyfile is defined as a [generator function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function*), hence the `function*` syntax. Like other functions, a generator runs from top to bottom, but unlike other functions, they can be exited and reentered at any time. This behavior is usually controlled using the [`yield`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/yield) keyword and an [iterator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Iterators_and_Generators) object which the generator function returns the first time it is called. You never use the iterator object in Fly, but you do use `yield` to hand over control to Fly in order complete an [asynchronous](http://rowanmanning.com/posts/javascript-for-beginners-async/) operation. Using this syntax we escape [callback hell](http://callbackhell.com/).
+
+You can yield any value from a generator function. If you `yield` a Promise, _Fly_ is smart enough to [unwrap](https://github.com/domenic/promises-unwrapping#promise-objects) it and reenter the generator after the promise is resolved. _Fly_ is able to do this and more using pseudo-[coroutines](https://en.wikipedia.org/wiki/Coroutine) via [co](https://github.com/tj/co).
 
 5. Make sure there is a file to copy.
 
