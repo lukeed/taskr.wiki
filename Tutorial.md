@@ -1,5 +1,5 @@
 ## _Fly_ Quickstart
-> Duration (< 5 min)
+> < 5 min read
 
 This tutorial will guide you through installing _Fly_ and running a simple task.
 
