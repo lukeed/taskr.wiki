@@ -98,8 +98,5 @@ You can yield any value from a generator function. If you `yield` a Promise, _Fl
 
 [![asciicast](https://asciinema.org/a/6xfw5dihbe9zlj23y8da9w1tf.png)](https://asciinema.org/a/6xfw5dihbe9zlj23y8da9w1tf)
 
-<div align="center">
-  <a href="http://github.com/flyjs/fly">
-    <img width=135px  src="https://cloud.githubusercontent.com/assets/8317250/8430194/35c6043a-1f6a-11e5-8cbd-af6cc86baa84.png">
-  </a>
-</div>
+
+
