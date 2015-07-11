@@ -60,15 +60,28 @@ echo 42 > secret
 ```
 fly -l
 
-la
+Available Tasks
+  default
+```
 
+7. Run _Fly_:
 
+```
 fly
+[23:51:52] Flying with /Users/$USER/.../try_fly/Flyfile.babel.js...
+[23:51:52] Starting "default"
+[23:51:52] Finished "default" in 14 ms
+```
 
-la 
-cat backup/thanks
-
+8. Confirm the filed was copied to the backup directory:
  
+```
+cat backup/secret
+42
+```
+
+9. That's it. Now, head on to the [documentation] / [wiki] to learn how to write Flyfiles.
+
 
 ### Screencast
 
