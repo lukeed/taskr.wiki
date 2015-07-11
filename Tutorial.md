@@ -1,5 +1,5 @@
 ## _Fly_ Quickstart
-> [Scroll to the bottom](#screencast) for the screencast version.
+> [Scroll to the bottom](#screencast) for the screencast.
 
 This tutorial will guide you through installing _Fly_ and running a simple task. 
 
