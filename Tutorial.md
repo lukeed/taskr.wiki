@@ -80,7 +80,7 @@ This tutorial will guide you through installing _Fly_ and running a simple task.
   42
   ```
 
-9. That's it. Now, head on to the [documentation](https://github.com/flyjs/fly/blob/master/docs/README.md) / [wiki](https://github.com/flyjs/fly/wiki) to learn how to write Flyfiles.
+9. That's it. See the [documentation](https://github.com/flyjs/fly/blob/master/docs/README.md) / [wiki](https://github.com/flyjs/fly/wiki) to learn more about Fly and how to write Flyfiles.
 
 
 ## About Generators and Tasks
