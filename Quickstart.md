@@ -24,6 +24,8 @@ This tutorial will guide you through installing _Fly_ and running a simple task.
   fly -h
   ```
 
+> If you can't run Fly is because you `node_modules/.bin` is not in your `$PATH`. You can either add it in POSIX shell `PATH=$PATH:node_modules/.bin` or in [fish](fishshell.com) `set PATH $PATH node_modules/.bin` or install Fly globally `npm i -g fly`.
+
 4. Let's create the simplest task. Copy a file to a backup directory:
 
   ```
