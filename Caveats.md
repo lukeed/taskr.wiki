@@ -1,1 +1,0 @@
-+ Fly's CLI engine `fly` collides with another utility [Flightplan](https://github.com/pstadler/flightplan). 
