@@ -29,22 +29,16 @@ This tutorial will guide you through installing _Fly_ and running a simple task.
 4. Let's create the simplest task. Copy a file to a backup directory:
 
   ```
-  $EDITOR Flyfile.babel.js
+  $EDITOR flyfile.js
   ```
 
-  > Flyfiles can be written in ES5/[6](/examples/Flyfile.babel.js)/[7](/examples/Flyfile7.babel.js) and [other](https://github.com/jashkenas/coffeescript/wiki/List-of-languages-that-compile-to-JS) variants.
+<!--  > Flyfiles can be written in ES5/[6](/examples/Flyfile.babel.js)/[7](/examples/Flyfile7.babel.js) and [other](https://github.com/jashkenas/coffeescript/wiki/List-of-languages-that-compile-to-JS) variants. -->
 
-  ES5
+  > **Note:** Flyfiles can only be written in ES5, for now. 
+  > There are concrete and immediate plans for a `fly-esnext` extension that will enable ES6 and ES7 support.
+
   ```js
-  exports.default = function* () {
-    yield this
-      .source("secret")
-      .target("backup")
-  }
-  ```
-  ES6
-  ```js
-  export default function* () {
+  module.exports.default = function * () {
     yield this
       .source("secret")
       .target("backup")
@@ -70,7 +64,7 @@ This tutorial will guide you through installing _Fly_ and running a simple task.
 
   ```
   fly
-  [23:51:52] Flying with /Users/$USER/.../try_fly/Flyfile.babel.js...
+  [23:51:52] Flying with /Users/$USER/.../try_fly/flyfile.js...
   [23:51:52] Starting "default"
   [23:51:52] Finished "default" in 14 ms
   ```
