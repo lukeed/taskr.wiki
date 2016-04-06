@@ -34,8 +34,7 @@ This tutorial will guide you through installing _Fly_ and running a simple task.
 
 <!--  > Flyfiles can be written in ES5/[6](/examples/Flyfile.babel.js)/[7](/examples/Flyfile7.babel.js) and [other](https://github.com/jashkenas/coffeescript/wiki/List-of-languages-that-compile-to-JS) variants. -->
 
-  > **Note:** Flyfiles can only be written in ES5, for now. 
-  > There are concrete and immediate plans for a `fly-esnext` extension that will enable ES6 and ES7 support.
+  > **Note:** Flyfiles by default are assumed ES5.  To use ES2015/ES2016 use [`fly-esnext`](https://github.com/lukeed/fly-esnext).
 
   ```js
   module.exports.default = function * () {
