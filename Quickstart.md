@@ -68,7 +68,7 @@ This tutorial will guide you through installing _Fly_ and running a simple task.
   [23:51:52] Finished "default" in 14 ms
   ```
 
-8. Confirm the filed was copied to the backup directory:
+8. Confirm the file was copied to the backup directory:
  
   ```
   cat backup/secret
